@@ -1,0 +1,6 @@
+@LabaratoryWork12_HostAddress = http://localhost:5004
+
+GET {{LabaratoryWork12_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
